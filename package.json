@@ -5,7 +5,6 @@
   "scripts": {
     "dev": "next dev",
     "build": "next build",
-<<<<<<< HEAD
     "start": "next start",
     "admin:create": "node --env-file=.env.local scripts/create-admin.mjs",
     "admin:demo": "node --env-file=.env.local scripts/seed-demo.mjs",
@@ -14,22 +13,12 @@
   "dependencies": {
     "lucide-react": "^1.33.0",
     "mongodb": "^6.22.0",
-=======
-    "start": "next start"
-  },
-  "dependencies": {
-    "lucide-react": "^1.33.0",
->>>>>>> 0d5536b1335fd21859754318f94759593b45e362
     "motion": "^12.23.0",
     "next": "^16.0.0",
     "nodemailer": "^10.5.0",
     "react": "^19.2.0",
-<<<<<<< HEAD
     "react-dom": "^19.2.0",
     "zod": "^4.6.7"
-=======
-    "react-dom": "^19.2.0"
->>>>>>> 0d5536b1335fd21859754318f94759593b45e362
   },
   "devDependencies": {
     "@types/node": "^24.0.0",

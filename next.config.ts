@@ -2,7 +2,6 @@ import type { NextConfig } from "next";
 
 const nextConfig: NextConfig = {
   reactStrictMode: true,
-<<<<<<< HEAD
   async headers() {
     return [
       {
@@ -27,8 +26,6 @@ const nextConfig: NextConfig = {
       },
     ];
   },
-=======
->>>>>>> 0d5536b1335fd21859754318f94759593b45e362
 };
 
 export default nextConfig;
