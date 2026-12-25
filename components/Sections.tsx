@@ -305,12 +305,9 @@ export function Footer() {
           &copy; {new Date().getFullYear()} {BRAND.name}. {t.footer.rights}
         </span>
         <span>{t.footer.tagline}</span>
-<<<<<<< HEAD
         <a href="/admin/login" className="footer__owners">
           {t.nav.owners}
         </a>
-=======
->>>>>>> 0d5536b1335fd21859754318f94759593b45e362
         <motion.button
           className="footer__top"
           onClick={() => scrollToId("#top")}

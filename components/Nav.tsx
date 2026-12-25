@@ -2,11 +2,7 @@
 
 import { useEffect, useState } from "react";
 import { AnimatePresence, motion, useMotionValueEvent, useScroll, useSpring } from "motion/react";
-<<<<<<< HEAD
 import { Lock, Menu, X } from "lucide-react";
-=======
-import { Menu, X } from "lucide-react";
->>>>>>> 0d5536b1335fd21859754318f94759593b45e362
 import { useLang } from "./LangProvider";
 import { RooflineMark } from "./Brand";
 import { LangSwitch } from "./LangSwitch";
@@ -109,12 +105,9 @@ export function Nav() {
         </nav>
 
         <div className="nav__cta">
-<<<<<<< HEAD
           <a href="/admin/login" className="nav__owners">
             <Lock size={13} aria-hidden="true" /> {t.nav.owners}
           </a>
-=======
->>>>>>> 0d5536b1335fd21859754318f94759593b45e362
           <LangSwitch id="desk" />
           <button className="btn btn--gold btn--sm" onClick={() => go("#contact")}>
             {t.nav.cta}
@@ -169,12 +162,9 @@ export function Nav() {
                 <button className="btn btn--gold" onClick={() => go("#contact")}>
                   {t.nav.cta}
                 </button>
-<<<<<<< HEAD
                 <a href="/admin/login" className="btn btn--ghost">
                   <Lock size={14} aria-hidden="true" /> {t.nav.owners}
                 </a>
-=======
->>>>>>> 0d5536b1335fd21859754318f94759593b45e362
               </motion.div>
             </motion.div>
           </motion.div>

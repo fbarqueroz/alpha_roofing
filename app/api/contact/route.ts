@@ -78,16 +78,11 @@ export async function POST(req: Request) {
     });
     return NextResponse.json({ ok: true });
   } catch (err) {
-<<<<<<< HEAD
     const e = err as { code?: string; responseCode?: number; response?: string };
     console.error("[contact] Error enviando correo:", err);
     return NextResponse.json(
       { ok: false, error: "send_failed", code: e.code, responseCode: e.responseCode, detail: e.response?.slice(0, 120) },
       { status: 502 }
     );
-=======
-    console.error("[contact] Error enviando correo:", err);
-    return NextResponse.json({ ok: false, error: "send_failed" }, { status: 502 });
->>>>>>> 0d5536b1335fd21859754318f94759593b45e362
   }
 }

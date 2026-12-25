@@ -2,12 +2,8 @@
 export const BRAND = {
   name: "Alpha Roofing & Gutters",
   owners: ["Aaron Vega", "Marlon Blanco"],
-<<<<<<< HEAD
   email: "fabianbarquero9@gmail.com",
   // "alpharoofingcr@gmail.com"
-=======
-  email: "alpharoofingcr@gmail.com",
->>>>>>> 0d5536b1335fd21859754318f94759593b45e362
   license1: "104.020436",
   license2: "105.011145",
   area: "Central Illinois",
@@ -37,11 +33,7 @@ export interface ProcessStep {
 }
 
 export interface CopyShape {
-<<<<<<< HEAD
   nav: { services: string; why: string; process: string; area: string; contact: string; cta: string; owners: string };
-=======
-  nav: { services: string; why: string; process: string; area: string; contact: string; cta: string };
->>>>>>> 0d5536b1335fd21859754318f94759593b45e362
   hero: { badge: string; title1: string; title2: string; sub: string; license: string };
   trust: string[];
   services: { eyebrow: string; title: string; sub: string; items: ServiceItem[] };
@@ -76,11 +68,7 @@ export interface CopyShape {
 /* ---------------------------- TRANSLATIONS ---------------------------- */
 export const COPY: Record<Lang, CopyShape> = {
   en: {
-<<<<<<< HEAD
     nav: { services: "Services", why: "Why Alpha", process: "Process", area: "Service Area", contact: "Contact", cta: "Free Estimate", owners: "Owner login" },
-=======
-    nav: { services: "Services", why: "Why Alpha", process: "Process", area: "Service Area", contact: "Contact", cta: "Free Estimate" },
->>>>>>> 0d5536b1335fd21859754318f94759593b45e362
     hero: {
       badge: `Locally Owned · Serving ${BRAND.area}`,
       title1: "Roofs, Gutters & Siding",
@@ -176,11 +164,7 @@ export const COPY: Record<Lang, CopyShape> = {
   },
 
   es: {
-<<<<<<< HEAD
     nav: { services: "Servicios", why: "Por Qué Alpha", process: "Proceso", area: "Zona de Servicio", contact: "Contacto", cta: "Estimado Gratis", owners: "Acceso dueños" },
-=======
-    nav: { services: "Servicios", why: "Por Qué Alpha", process: "Proceso", area: "Zona de Servicio", contact: "Contacto", cta: "Estimado Gratis" },
->>>>>>> 0d5536b1335fd21859754318f94759593b45e362
     hero: {
       badge: `Negocio Local · Sirviendo ${BRAND.area}`,
       title1: "Techos, Canales y Siding",
